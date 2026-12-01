@@ -245,10 +245,12 @@ Access the project explanation video:
 📸 Screenshots
 
 Screenshot 1 — Sales Overview !
+
 <img width="717" height="407" alt="page 1" src="https://github.com/user-attachments/assets/f5a1c32d-c07c-4453-b623-b7f95a03d552" />
 
 
-Screenshot 2 — Product Analysis ![Product Analysis](screenshots/pr2_page2.png)
+Screenshot 2 — Product Analysis !
+
 <img width="736" height="420" alt="page 2" src="https://github.com/user-attachments/assets/07f3a452-f0c6-4a01-9b24-836eb1808863" />
 
 
