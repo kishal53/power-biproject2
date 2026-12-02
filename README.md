@@ -240,7 +240,7 @@ Tool: Microsoft Power BI Desktop.
 
 Access the project explanation video:
 
-📂 Open Myntra Project Explanation on Google Drive ← replace with your link
+📂 https://drive.google.com/file/d/1K42tTLLM2c6i7Yr12DqPFReXwRqd5Rl7/view?usp=sharing
 
 📸 Screenshots
 
